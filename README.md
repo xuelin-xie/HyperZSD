@@ -7,9 +7,9 @@ Official PyTorch implementation for the paper: **"Enabling Efficient Zero-Shot N
 Zero-shot Noise2Noise (ZSN2N) has shown immense potential for image restoration without clean targets. However, directly applying vanilla ZSN2N to Hyperspectral Images (HSIs) faces two fatal bottlenecks: the violation of the zero-mean assumption under structured stripe noise, and limited robustness to complex heteroscedastic mixed noise (Gaussian + impulse + stripes). 
 ![image](https://github.com/xuelin-xie/HyperZSD/blob/main/Images/Background.png)
 
-**We propose Hyper-ZSD**, a highly efficient, zero-shot self-supervised framework designed specifically for HSIs. By introducing a theoretically justified Neighborhood-Completion (NC) downsampler and a Mask-Guided Residual Learning strategy, Hyper-ZSD achieves state-of-the-art mixed-noise removal while taking only a few seconds on a single GPU. 
+**We propose Hyper-ZSD**, a highly efficient, zero-shot self-supervised framework designed specifically for HSIs. By introducing a theoretically justified Neighborhood-Completion (NC) downsampler and a Mask-Guided Residual Learning strategy, Hyper-ZSD achieves robust mixed-noise removal while taking only a few seconds on a single GPU. 
 
-> **Key Advantage:** Hyper-ZSD contains only **~40,000 parameters** and requires **no clean data, no external training sets, and no pre-trained models**. It achieves true one-shot zero-shot restoration.
+> **Key Advantage:** Hyper-ZSD contains only **~40k parameters** and requires **no clean data, no external training sets, and no pre-trained models**. It achieves true one-shot zero-shot restoration.
 
 # Contents
 This repository contains the official PyTorch implementation of Hyper-ZSD. The core framework of this work is:
@@ -68,8 +68,11 @@ To overcome the limitations of vanilla ZSN2N, Hyper-ZSD is built upon three syne
 3. **Robustness:** Consistently outperforms complex model-based and deep learning-based baselines under severe mixed noise.
 4. **Purity:** Requires no pre-training (unlike FastHyMix, HIR-Diff, etc.) and no clean references.
 
+## ⚠️ Scope and Limitations
+We do not claim state-of-the-art performance across most noise scenarios, and we acknowledge that Hyper-ZSD may not match many supervised or pretrained methods. Its main contribution is to bring the ZSN2N paradigm into HSI denoising and address its limitations under complex noise such as stripes and salt-and-pepper. We hope this work can inspire further research in this field.
+
 # Paper Information:
-Xuelin Xie, Xiliang Lu, and Long Chen. Enabling Efficient Zero-Shot Noise2Noise for Hyperspectral Images. Revised manuscript resubmitted to "IEEE Transactions on Geoscience and Remote Sensing" (IEEE TGRS).
+Xuelin Xie, Xiliang Lu, and Long Chen. Enabling Efficient Zero-Shot Noise2Noise for Hyperspectral Images, submitted to "IEEE Transactions on Geoscience and Remote Sensing" (IEEE TGRS) after minor revision.
 
 # 🛠️ Usage
 *(Code will be updated here upon acceptance)*
