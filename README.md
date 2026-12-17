@@ -68,8 +68,8 @@ To overcome the limitations of vanilla ZSN2N, Hyper-ZSD is built upon three syne
 3. **Robustness:** Consistently outperforms complex model-based and deep learning-based baselines under severe mixed noise.
 4. **Purity:** Requires no pre-training (unlike FastHyMix, HIR-Diff, etc.) and no clean references.
 
-## ⚠️ Scope and Limitations
-We do not claim state-of-the-art performance across most noise scenarios, and we acknowledge that Hyper-ZSD may not match many supervised or pretrained methods. Its main contribution is to bring the ZSN2N paradigm into HSI denoising and address its limitations under complex noise such as stripes and salt-and-pepper. We hope this work can inspire further research in this field.
+# ⚠️ Limitations and Positioning
+We do not claim that Hyper-ZSD achieves state-of-the-art performance across most noise scenarios. In fact, we acknowledge that its performance may not match that of many supervised or pretrained methods. Our main contribution is instead to introduce the Zero-Shot Noise2Noise (ZSN2N) paradigm into hyperspectral image (HSI) denoising and to address its limitations under complex noise such as stripe and salt-and-pepper noise. We hope this work can provide inspiration for researchers in the HSI denoising community.
 
 # Paper Information:
 Xuelin Xie, Xiliang Lu, and Long Chen. Enabling Efficient Zero-Shot Noise2Noise for Hyperspectral Images, submitted to "IEEE Transactions on Geoscience and Remote Sensing" (IEEE TGRS) after minor revision.
